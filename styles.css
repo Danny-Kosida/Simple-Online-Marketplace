@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fff0f6;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(to right, #000, #ff69b4);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header input {
+  margin-top: 15px;
+  padding: 10px;
+  width: 60%;
+  border-radius: 10px;
+  border: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(255,105,180,0.3);
+  padding: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.card h3 {
+  color: #e91e63;
+}
+
+button {
+  background: #000;
+  color: #ff69b4;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  background: #000;
+  color: #ccc;
+  text-align: center;
+  padding: 10px;
+}
+.register {
+  background: white;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(255,105,180,0.3);
+}
+
+.register input {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ff69b4;
+}
+
+.register button {
+  background: black;
+  color: #ff69b4;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#message {
+  margin-top: 10px;
+}
+
